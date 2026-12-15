@@ -33,7 +33,8 @@ The grammar is stricter than ddcutil:
 - ddcutil accepts spaces around the dot of the MCCS version (``2 . 2``);
   this parser does not.
 
-The examples in ``examples/`` are taken from the ddcutil documentation.
+The examples in ``examples/`` are taken from the ddcutil documentation;
+``commented.mccs`` adds comments and blank lines to one of them.
 
 
 Tests

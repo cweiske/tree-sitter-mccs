@@ -1,0 +1,28 @@
+# User defined features for the Samsung U32H75x
+# from the ddcutil documentation, extended with
+# comments and blank lines.
+#
+# Save as ~/.local/share/ddcutil/SAM-U32H75x-3586.mccs
+
+MFG_ID       SAM
+MODEL        U32H75x
+PRODUCT_CODE 3586
+
+* MCCS version reported by the monitor is wrong
+MCCS_VERSION 2.1
+
+
+# Input source: the monitor has no VGA and DVI inputs
+FEATURE_CODE 60 Input Source
+  ATTRS NC RW
+
+  # HDMI inputs
+  VALUE x05 HDMI-1
+  VALUE x06 HDMI-2
+
+  # DisplayPort
+  VALUE x0f DisplayPort
+
+# Brightness, 0 to 100
+FEATURE_CODE 10 Brightness
+  ATTRS C RW
