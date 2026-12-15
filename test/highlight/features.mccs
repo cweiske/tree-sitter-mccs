@@ -1,0 +1,23 @@
+FEATURE_CODE 60 Input Source
+# <- keyword
+#            ^ number
+#               ^ function
+#                     ^ function
+  ATTRS NC RW
+# ^ keyword
+#       ^ constant.builtin
+#          ^ constant.builtin
+  VALUE x0f DisplayPort
+# ^ keyword
+#       ^ number
+#           ^ string
+  VALUE 17 Port #2
+#       ^ number
+#          ^ string
+#               ^ string
+FEATURE_CODE xFB Another Feature
+#            ^ number
+#                ^ function
+  ATTRS CCONT RO
+#       ^ constant.builtin
+#             ^ constant.builtin

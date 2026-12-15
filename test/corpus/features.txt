@@ -1,0 +1,145 @@
+================================================================================
+Feature code formats
+================================================================================
+
+FEATURE_CODE FD Plain hex
+FEATURE_CODE xFB With x
+FEATURE_CODE XFB With X
+FEATURE_CODE 0xfa With 0x
+FEATURE_CODE 0XFA With 0X
+FEATURE_CODE 60h With h
+FEATURE_CODE 60H With H
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (feature
+    (feature_code)
+    (feature_name))
+  (feature
+    (feature_code)
+    (feature_name))
+  (feature
+    (feature_code)
+    (feature_name))
+  (feature
+    (feature_code)
+    (feature_name))
+  (feature
+    (feature_code)
+    (feature_name))
+  (feature
+    (feature_code)
+    (feature_name))
+  (feature
+    (feature_code)
+    (feature_name)))
+
+================================================================================
+Value formats
+================================================================================
+
+FEATURE_CODE 60 Input Source
+  VALUE 17 Decimal
+  VALUE x11 With x
+  VALUE X11 With X
+  VALUE 0x11 With 0x
+  VALUE 0X11 With 0X
+  VALUE 11h With h
+  VALUE 11H With H
+  VALUE 0ffh Hex starting with a digit
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (feature
+    (feature_code)
+    (feature_name)
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))))
+
+================================================================================
+All attributes
+================================================================================
+
+FEATURE_CODE 60 Input Source
+  ATTRS RW RO WO C CCONT NC SNC XNC T
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute)
+      (attribute)
+      (attribute)
+      (attribute)
+      (attribute)
+      (attribute)
+      (attribute)
+      (attribute)
+      (attribute))))
+
+================================================================================
+Several ATTRS lines
+================================================================================
+
+FEATURE_CODE 60 Input Source
+  ATTRS NC
+  ATTRS RW
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute))
+    (attributes
+      (attribute))))
+
+================================================================================
+VALUE lines before ATTRS
+================================================================================
+
+FEATURE_CODE 60 Input Source
+  VALUE x0f DisplayPort
+  ATTRS NC RW
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (feature
+    (feature_code)
+    (feature_name)
+    (value
+      (number)
+      (description))
+    (attributes
+      (attribute)
+      (attribute))))

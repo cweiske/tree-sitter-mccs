@@ -1,0 +1,196 @@
+================================================================================
+Example from the ddcutil documentation (SAM-U32H75x-3586.mccs)
+================================================================================
+
+MFG_ID       SAM
+MODEL        U32H75x
+PRODUCT_CODE 3586
+MCCS_VERSION 2.1
+FEATURE_CODE 60 Input Source
+  ATTRS NC RW
+  VALUE x05 HDMI-1
+  VALUE x06 HDMI-2
+  VALUE x0f DisplayPort
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (manufacturer
+    (manufacturer_id))
+  (model
+    (model_name))
+  (product_code
+    (integer))
+  (mccs_version
+    (version))
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute)
+      (attribute))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))))
+
+================================================================================
+Example from the ddcutil documentation (DEL-DELL_U2222-16485.mccs)
+================================================================================
+
+MFG_ID       DEL
+MODEL        DELL U2222
+PRODUCT_CODE 16485
+MCCS_VERSION 2.2
+FEATURE_CODE FD  Feature Name
+    ATTRS NC RW
+    VALUE 0 First Val
+    VALUE 0X01 Second Val 0x
+    VALUE X02  Third value X
+    VALUE 03H  H at end
+FEATURE_CODE xFB Another Feature
+    ATTRS C RO
+FEATURE_CODE 0xfa a feature with code staring with 0x
+    ATTRS C RO 
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (manufacturer
+    (manufacturer_id))
+  (model
+    (model_name))
+  (product_code
+    (integer))
+  (mccs_version
+    (version))
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute)
+      (attribute))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description))
+    (value
+      (number)
+      (description)))
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute)
+      (attribute)))
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute)
+      (attribute))))
+
+================================================================================
+Empty file
+================================================================================
+
+
+--------------------------------------------------------------------------------
+
+(source_file)
+
+================================================================================
+Blank lines and indentation
+================================================================================
+
+
+   
+MFG_ID SAM
+
+	
+  MODEL U32H75x
+
+FEATURE_CODE 10 Brightness
+
+    ATTRS C RW
+
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (manufacturer
+    (manufacturer_id))
+  (model
+    (model_name))
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute)
+      (attribute))))
+
+================================================================================
+Tabs between fields
+================================================================================
+
+MFG_ID	SAM
+FEATURE_CODE	60	Input Source
+	VALUE	x0f	DisplayPort
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (manufacturer
+    (manufacturer_id))
+  (feature
+    (feature_code)
+    (feature_name)
+    (value
+      (number)
+      (description))))
+
+================================================================================
+Trailing whitespace is not part of names
+================================================================================
+
+MODEL   DELL U2222   
+FEATURE_CODE 60 Input Source  
+  ATTRS NC RW  
+  VALUE x0f Display Port 	
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (model
+    (model_name))
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute)
+      (attribute))
+    (value
+      (number)
+      (description))))
+
+================================================================================
+VCP_VERSION is an alias of MCCS_VERSION
+================================================================================
+
+VCP_VERSION 3.0
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (mccs_version
+    (version)))

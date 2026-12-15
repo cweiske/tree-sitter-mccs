@@ -1,0 +1,18 @@
+# Monitor identification
+# <- comment
+MFG_ID       SAM
+# <- keyword
+#            ^ constant
+MODEL        U32H75x
+# <- keyword
+#            ^ string
+PRODUCT_CODE 3586
+# <- keyword
+#            ^ number
+MCCS_VERSION 2.1
+# <- keyword
+#            ^ number.float
+VCP_VERSION 2.2
+# <- keyword
+* old style comment
+# <- comment

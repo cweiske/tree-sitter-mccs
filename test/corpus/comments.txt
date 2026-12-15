@@ -1,0 +1,102 @@
+================================================================================
+Comments with # and *
+================================================================================
+
+# a comment
+* another comment
+MFG_ID DEL
+#no space
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (comment)
+  (comment)
+  (manufacturer
+    (manufacturer_id))
+  (comment))
+
+================================================================================
+Indented comments
+================================================================================
+
+  # indented
+	* tab indented
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (comment)
+  (comment))
+
+================================================================================
+Comment inside a feature
+================================================================================
+
+FEATURE_CODE 60 Input Source
+  ATTRS NC RW
+  # values from the manual
+  VALUE x0f DisplayPort
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute)
+      (attribute))
+    (comment)
+    (value
+      (number)
+      (description))))
+
+================================================================================
+Comments after a feature are top-level
+================================================================================
+
+FEATURE_CODE 10 Brightness
+  ATTRS C RW
+# Input source
+FEATURE_CODE 60 Input Source
+  ATTRS NC RW
+# end
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute)
+      (attribute)))
+  (comment)
+  (feature
+    (feature_code)
+    (feature_name)
+    (attributes
+      (attribute)
+      (attribute)))
+  (comment))
+
+================================================================================
+# inside a name is not a comment
+================================================================================
+
+MODEL Monitor #2
+FEATURE_CODE 60 Input # Source
+  VALUE 1 Port *1
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (model
+    (model_name))
+  (feature
+    (feature_code)
+    (feature_name)
+    (value
+      (number)
+      (description))))

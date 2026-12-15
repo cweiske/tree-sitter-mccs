@@ -1,0 +1,14 @@
+MFG_ID       DEL
+MODEL        DELL U2222
+PRODUCT_CODE 16485
+MCCS_VERSION 2.2
+FEATURE_CODE FD  Feature Name
+    ATTRS NC RW
+    VALUE 0 First Val
+    VALUE 0X01 Second Val 0x
+    VALUE X02  Third value X
+    VALUE 03H  H at end
+FEATURE_CODE xFB Another Feature
+    ATTRS C RO
+FEATURE_CODE 0xfa a feature with code staring with 0x
+    ATTRS C RO 
