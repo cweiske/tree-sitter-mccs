@@ -1,0 +1,8 @@
+MODEL U32H75x
+#     ^ definition.monitor
+FEATURE_CODE 60 Input Source
+#               ^ definition.feature
+  ATTRS NC RW
+  VALUE x0f DisplayPort
+FEATURE_CODE xFB Another Feature
+#                ^ definition.feature
