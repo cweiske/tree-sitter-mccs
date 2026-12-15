@@ -14,7 +14,7 @@ description = "ddcutil user defined features (.mccs) grammar for tree-sitter"
 keywords = [ "incremental", "parsing", "tree-sitter", "mccs" ]
 license.text = "CC0-1.0"
 name = "tree-sitter-mccs"
-readme = "README.md"
+readme = "README.rst"
 requires-python = ">=3.10"
 version = "0.1.0"
 

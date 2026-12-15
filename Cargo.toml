@@ -7,7 +7,7 @@ edition = "2024"
 keywords = [ "incremental", "parsing", "tree-sitter", "mccs" ]
 license = "CC0-1.0"
 name = "tree-sitter-mccs"
-readme = "README.md"
+readme = "README.rst"
 repository = "https://github.com/cweiske/tree-sitter-mccs"
 version = "0.1.0"
 
