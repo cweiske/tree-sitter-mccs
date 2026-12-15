@@ -1,7 +1,8 @@
 tree-sitter-mccs
 ================
 
-A tree-sitter parser for ddcutil's user defined feature files (``*.mccs``).
+A tree-sitter parser for ddcutil's user defined feature files (``*.mccs``),
+and an emacs syntax highlighting mode ``mccs-ts-mode``.
 
 ddcutil reads them to learn about monitor specific VCP features,
 or to override the values of standard features::
